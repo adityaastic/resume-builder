@@ -200,5 +200,30 @@
       "awarder": "XYZ client",
       "summary": "Awarded for exceptional improvements made to improve user experience"
     }
+  ],
+  "spokenLanguages": [
+    {
+      "name": "English",
+      "proficiency": "proficient"
+    },
+    {
+      "name": "Hindi",
+      "proficiency": "native"
+    },
+    {
+      "name": "Spanish",
+      "proficiency": "beginner"
+    }
+  ],
+
+  "interests": [
+    {
+      "domain": "HOBBIES",
+      "items": [{ "name": "Reading" }, { "name": "Photography" }]
+    },
+    {
+      "domain": "SPORTS",
+      "items": [{ "name": "Cricket" }, { "name": "Football" }]
+    }
   ]
 }

@@ -42,6 +42,15 @@ export const AVAILABLE_TEMPLATES: ITemplate = {
       ssr: false,
     }),
   },
+
+  Classical: {
+    id: 'Classical',
+    name: 'Classical Resume',
+    thumbnail: '/templates/classical.png',
+    component: dynamic(() => import('@/templates/Classical/ClassicalTemplate'), {
+      ssr: false,
+    }),
+  },
 };
 
 export const CUSTOM_THEME_COLOR: IThemeColor = {

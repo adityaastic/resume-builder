@@ -15,6 +15,8 @@ import { useBasicDetails } from './basic';
 import { useEducations } from './education';
 import { useExperiences } from './experience';
 import { useVoluteeringStore } from './volunteering';
+import { useSpokenLanguages } from './spokenLanguages';
+import { useInterests } from './interests';
 
 export const useResumeStore = () => {
   return {
@@ -34,6 +36,8 @@ export const useResumeStore = () => {
       tools: useTools((state) => state.values),
     },
     activities: useActivity((state) => state.get()),
+    spokenLanguages: useSpokenLanguages((state) => state.languages), // NEW
+    interests: useInterests((state) => state.groups), // NEW
   };
 };
 
@@ -54,4 +58,7 @@ export const resetResumeStore = () => {
   useVoluteeringStore.getState().reset(ResumeData.volunteer);
   useAwards.getState().reset(ResumeData.awards);
   useActivity.getState().reset(ResumeData.activities);
+  // NEW: Reset spoken languages and interests
+  useSpokenLanguages.getState().reset((ResumeData as any).spokenLanguages || []);
+  useInterests.getState().reset((ResumeData as any).interests || []);
 };
